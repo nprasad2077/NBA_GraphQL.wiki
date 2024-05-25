@@ -13,7 +13,7 @@
 
      ```graphQL
      query {
-       playerTotalsAll(name: "LeBron James") {
+       playerTotals(name: "LeBron James") {
          playerName
          position
          season
@@ -30,7 +30,7 @@
 
      ```graphQL
      query {
-       playerTotalsAll(name: "LeBron James") {
+       playerTotals(name: "LeBron James") {
          playerName
          position
          season
@@ -49,7 +49,7 @@
 
      ```graphQL
      query {
-       playerTotalsAll(position: "C", ordering: "-total_rb") {
+       playerTotals(position: "C", ordering: "-total_rb") {
          playerName
          totalRb
          team
@@ -66,7 +66,7 @@
 
      ```graphQL
      query {
-       playerAdvancedAll(team: "HOU", season: 2019, position: "PG", ordering: "-win_shares") {
+       playerAdvanced(team: "HOU", season: 2019, position: "PG", ordering: "-win_shares") {
          playerName
          position
          team
@@ -84,7 +84,7 @@
 
      ```graphQL
      query {
-       playerAdvancedAll(name: "Kobe Bryant") {
+       playerAdvanced(name: "Kobe Bryant") {
          playerName
          age
          assistPercent
@@ -110,7 +110,7 @@
 
      ```graphQL
      query {
-       playerTotalsAll(team: "LAL", ordering: "-points") {
+       playerTotals(team: "LAL", ordering: "-points") {
          playerName
          points
        }
