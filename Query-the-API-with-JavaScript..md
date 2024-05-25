@@ -7,7 +7,7 @@ To query the NBA GraphQL API using JavaScript, you can use the `fetch` API or a 
 ```javascript
 const query = `
 query {
-  playerTotalsAll(name: "LeBron James") {
+  playerTotals(name: "LeBron James") {
     playerName
     position
     season
@@ -52,7 +52,7 @@ const axios = require('axios');
 
 const query = `
 query {
-  playerTotalsAll(name: "LeBron James") {
+  playerTotals(name: "LeBron James") {
     playerName
     position
     season
