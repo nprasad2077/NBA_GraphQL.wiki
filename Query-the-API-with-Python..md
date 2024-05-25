@@ -20,7 +20,7 @@ import requests
 # Define the GraphQL query
 query = """
 query {
-  playerTotalsAll(name: "LeBron James") {
+  playerTotals(name: "LeBron James") {
     playerName
     position
     season
